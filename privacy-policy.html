@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidad — Aura: ligar & chat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --rose: #e8476a;
+      --rose-light: #f7c5d0;
+      --rose-dark: #b5294a;
+      --cream: #fdf6f0;
+      --text: #1a1014;
+      --muted: #7a6570;
+      --border: #f0dde5;
+      --card: #ffffff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    /* ---- HEADER ---- */
+    header {
+      background: linear-gradient(135deg, #e8476a 0%, #c0305a 60%, #8a1040 100%);
+      color: white;
+      padding: 60px 24px 50px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 70% 30%, rgba(255,255,255,0.12) 0%, transparent 60%);
+    }
+    .header-icon {
+      font-size: 52px;
+      margin-bottom: 16px;
+      display: block;
+      filter: drop-shadow(0 4px 16px rgba(0,0,0,0.2));
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+      position: relative;
+    }
+    header p {
+      font-size: 14px;
+      opacity: 0.85;
+      font-weight: 300;
+      position: relative;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 999px;
+      padding: 5px 16px;
+      font-size: 12px;
+      font-weight: 500;
+      margin-top: 16px;
+      letter-spacing: 0.5px;
+      position: relative;
+    }
+
+    /* ---- MAIN ---- */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ---- INTRO BOX ---- */
+    .intro-box {
+      background: white;
+      border-left: 4px solid var(--rose);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+      box-shadow: 0 2px 16px rgba(232,71,106,0.08);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .intro-box strong { color: var(--rose-dark); }
+
+    /* ---- SECTIONS ---- */
+    section {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 12px rgba(0,0,0,0.05);
+      border: 1px solid var(--border);
+    }
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: var(--rose-dark);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    section h2 .ico {
+      background: var(--rose-light);
+      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      flex-shrink: 0;
+    }
+    section h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--rose);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin: 18px 0 8px;
+    }
+    section p, section li {
+      color: #3d2830;
+      font-size: 14.5px;
+      line-height: 1.8;
+    }
+    section ul {
+      padding-left: 0;
+      list-style: none;
+    }
+    section ul li {
+      padding: 4px 0 4px 22px;
+      position: relative;
+    }
+    section ul li::before {
+      content: '•';
+      color: var(--rose);
+      position: absolute;
+      left: 4px;
+      font-weight: 700;
+    }
+
+    /* ---- DATA TABLE ---- */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13.5px;
+    }
+    .data-table th {
+      background: var(--rose);
+      color: white;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 500;
+    }
+    .data-table th:first-child { border-radius: 8px 0 0 0; }
+    .data-table th:last-child  { border-radius: 0 8px 0 0; }
+    .data-table td {
+      padding: 9px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: #3d2830;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:nth-child(even) td { background: #fdf0f3; }
+
+    /* ---- PILLS ---- */
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      margin: 2px 3px 2px 0;
+    }
+    .pill-yes  { background: #d4edda; color: #155724; }
+    .pill-no   { background: #f8d7da; color: #721c24; }
+    .pill-opt  { background: #fff3cd; color: #856404; }
+
+    /* ---- RIGHTS GRID ---- */
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .right-card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+    }
+    .right-card .r-icon { font-size: 22px; display: block; margin-bottom: 6px; }
+    .right-card .r-title { font-weight: 600; color: var(--rose-dark); margin-bottom: 3px; font-size: 13px; }
+    .right-card .r-desc  { color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+
+    /* ---- CONTACT ---- */
+    .contact-box {
+      background: linear-gradient(135deg, #fdf0f3, #fce4ec);
+      border: 1px solid var(--rose-light);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-top: 32px;
+      text-align: center;
+    }
+    .contact-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: var(--rose-dark);
+      margin-bottom: 8px;
+    }
+    .contact-box a {
+      color: var(--rose);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+
+    /* ---- COMPLIANCE BADGES ---- */
+    .compliance {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .comp-badge {
+      background: white;
+      border: 1.5px solid var(--rose-light);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--rose-dark);
+    }
+
+    /* ---- FOOTER ---- */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="header-icon">💫</span>
+  <h1>Política de Privacidad</h1>
+  <p>Aura: ligar & chat</p>
+  <div class="badge">Última actualización: 28 de febrero de 2026</div>
+</header>
+
+<main>
+
+  <div class="intro-box">
+    En <strong>Aura: ligar & chat</strong> respetamos y protegemos tu privacidad. Esta política explica qué datos recopilamos, cómo los usamos y cuáles son tus derechos. Al usar la aplicación, aceptas los términos descritos aquí. Si no estás de acuerdo, por favor deja de usar la app.
+  </div>
+
+  <!-- 1. RESPONSABLE -->
+  <section>
+    <h2><span class="ico">🏢</span>1. Responsable del Tratamiento</h2>
+    <ul>
+      <li><strong>Desarrollador:</strong> Sebastian Sierra</li>
+      <li><strong>Aplicación:</strong> Aura: ligar & chat</li>
+      <li><strong>País:</strong> Colombia</li>
+      <li><strong>Correo de contacto:</strong> jssierrapi@unadvirtual.edu.co</li>
+    </ul>
+  </section>
+
+  <!-- 2. DATOS QUE RECOPILAMOS -->
+  <section>
+    <h2><span class="ico">📋</span>2. Datos que Recopilamos</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Categoría</th>
+          <th>Dato</th>
+          <th>Requerido</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Identidad</td><td>Nombre y apellido</td><td><span class="pill pill-yes">Sí</span></td></tr>
+        <tr><td>Contacto</td><td>Correo electrónico</td><td><span class="pill pill-yes">Sí</span></td></tr>
+        <tr><td>Identidad</td><td>Fecha de nacimiento</td><td><span class="pill pill-yes">Sí</span></td></tr>
+        <tr><td>Identidad</td><td>Género</td><td><span class="pill pill-yes">Sí</span></td></tr>
+        <tr><td>Multimedia</td><td>Fotos de perfil y galería</td><td><span class="pill pill-yes">Sí</span></td></tr>
+        <tr><td>Ubicación</td><td>Ubicación aproximada</td><td><span class="pill pill-opt">Opcional</span></td></tr>
+        <tr><td>Comunicación</td><td>Mensajes, fotos, notas de voz</td><td><span class="pill pill-yes">Sí</span></td></tr>
+        <tr><td>Técnico</td><td>ID de dispositivo, IP, SO</td><td><span class="pill pill-yes">Sí</span></td></tr>
+        <tr><td>Uso</td><td>Historial de actividad en la app</td><td><span class="pill pill-yes">Sí</span></td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:12px; font-size:13px; color:var(--muted);">No recopilamos datos de menores de 18 años de forma intencional.</p>
+  </section>
+
+  <!-- 3. FINALIDAD -->
+  <section>
+    <h2><span class="ico">🎯</span>3. Finalidad del Tratamiento</h2>
+    <p>Usamos tus datos exclusivamente para:</p>
+    <ul>
+      <li>Crear y gestionar tu cuenta de usuario.</li>
+      <li>Facilitar la comunicación en tiempo real entre usuarios conectados.</li>
+      <li>Mostrar perfiles compatibles según tus preferencias.</li>
+      <li>Enviar notificaciones push de mensajes y actividad.</li>
+      <li>Mejorar la funcionalidad, rendimiento y experiencia de la app.</li>
+      <li>Prevenir fraudes, abusos y garantizar la seguridad.</li>
+      <li>Cumplir con obligaciones legales aplicables.</li>
+    </ul>
+    <p style="margin-top:12px;"><strong>No usamos tus datos para publicidad de terceros ni los vendemos.</strong></p>
+  </section>
+
+  <!-- 4. COMPARTIR DATOS -->
+  <section>
+    <h2><span class="ico">🤝</span>4. Compartir Información</h2>
+    <h3>Con otros usuarios</h3>
+    <ul>
+      <li>Tu perfil público (nombre, foto, edad) es visible para quienes te conectas.</li>
+      <li>Tus mensajes y fotos solo son visibles para tu pareja conectada.</li>
+    </ul>
+    <h3>Con proveedores de servicios (procesadores de datos)</h3>
+    <table class="data-table" style="margin-top:8px;">
+      <thead>
+        <tr><th>Proveedor</th><th>Función</th><th>Política de privacidad</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Supabase</td>
+          <td>Almacenamiento seguro de datos (base de datos y archivos)</td>
+          <td><a href="https://supabase.com/privacy" target="_blank" style="color:var(--rose);">Ver política</a></td>
+        </tr>
+        <tr>
+          <td>Firebase (Google)</td>
+          <td>Notificaciones push</td>
+          <td><a href="https://firebase.google.com/support/privacy" target="_blank" style="color:var(--rose);">Ver política</a></td>
+        </tr>
+        <tr>
+          <td>Expo</td>
+          <td>Servicios de desarrollo y distribución</td>
+          <td><a href="https://expo.dev/privacy" target="_blank" style="color:var(--rose);">Ver política</a></td>
+        </tr>
+      </tbody>
+    </table>
+    <h3>Lo que NO hacemos</h3>
+    <ul>
+      <li><span class="pill pill-no">❌</span> No vendemos datos personales a terceros.</li>
+      <li><span class="pill pill-no">❌</span> No compartimos datos para publicidad dirigida.</li>
+      <li><span class="pill pill-no">❌</span> No cedemos datos a brokers de información.</li>
+    </ul>
+  </section>
+
+  <!-- 5. SEGURIDAD -->
+  <section>
+    <h2><span class="ico">🔒</span>5. Seguridad de los Datos</h2>
+    <ul>
+      <li>Datos almacenados con <strong>encriptación en reposo y en tránsito (TLS/HTTPS)</strong>.</li>
+      <li>Autenticación segura mediante <strong>tokens JWT</strong>.</li>
+      <li>Políticas de seguridad a nivel de fila <strong>(Row Level Security - RLS)</strong> en base de datos.</li>
+      <li>Acceso restringido: solo tú y tu pareja conectada pueden ver vuestros mensajes.</li>
+      <li>Revisiones periódicas de seguridad para proteger tu información.</li>
+    </ul>
+    <p style="margin-top:10px; color:var(--muted); font-size:13.5px;">Ningún sistema es 100% infalible. En caso de brecha de seguridad que afecte tus datos, te notificaremos en el plazo legalmente establecido.</p>
+  </section>
+
+  <!-- 6. RETENCIÓN -->
+  <section>
+    <h2><span class="ico">⏳</span>6. Retención de Datos</h2>
+    <ul>
+      <li>Conservamos tus datos mientras tu cuenta esté activa.</li>
+      <li>Al <strong>eliminar tu cuenta</strong>, se eliminan permanentemente: tu perfil, mensajes, fotos y conexiones.</li>
+      <li>Algunos datos técnicos (logs) pueden conservarse hasta <strong>90 días</strong> por motivos de seguridad y legales, tras lo cual se eliminan.</li>
+      <li>Puedes exportar tus datos antes de eliminar tu cuenta.</li>
+    </ul>
+  </section>
+
+  <!-- 7. TUS DERECHOS -->
+  <section>
+    <h2><span class="ico">⚖️</span>7. Tus Derechos</h2>
+    <div class="rights-grid">
+      <div class="right-card">
+        <span class="r-icon">👁️</span>
+        <div class="r-title">Acceso</div>
+        <div class="r-desc">Solicitar copia de todos tus datos personales.</div>
+      </div>
+      <div class="right-card">
+        <span class="r-icon">✏️</span>
+        <div class="r-title">Rectificación</div>
+        <div class="r-desc">Corregir datos incorrectos o desactualizados.</div>
+      </div>
+      <div class="right-card">
+        <span class="r-icon">🗑️</span>
+        <div class="r-title">Eliminación</div>
+        <div class="r-desc">Borrar tu cuenta y todos tus datos asociados.</div>
+      </div>
+      <div class="right-card">
+        <span class="r-icon">📦</span>
+        <div class="r-title">Portabilidad</div>
+        <div class="r-desc">Exportar tu información en formato legible.</div>
+      </div>
+      <div class="right-card">
+        <span class="r-icon">🚫</span>
+        <div class="r-title">Oposición</div>
+        <div class="r-desc">Oponerte al tratamiento de tus datos en ciertos casos.</div>
+      </div>
+      <div class="right-card">
+        <span class="r-icon">🔕</span>
+        <div class="r-title">Revocar permisos</div>
+        <div class="r-desc">Desactivar cámara, galería, ubicación o notificaciones desde tu dispositivo.</div>
+      </div>
+    </div>
+    <p style="margin-top:16px; font-size:13.5px;">Para ejercer cualquiera de estos derechos, contáctanos en <a href="mailto:jssierrapi@unadvirtual.edu.co" style="color:var(--rose);">jssierrapi@unadvirtual.edu.co</a>. Responderemos en un plazo máximo de <strong>30 días hábiles</strong>.</p>
+  </section>
+
+  <!-- 8. PERMISOS -->
+  <section>
+    <h2><span class="ico">📱</span>8. Permisos de la App</h2>
+    <h3>Requeridos</h3>
+    <ul>
+      <li><strong>Cámara:</strong> Para tomar y enviar fotos a tu pareja.</li>
+      <li><strong>Galería / Almacenamiento:</strong> Para seleccionar y compartir fotos.</li>
+      <li><strong>Notificaciones:</strong> Para recibir alertas de mensajes nuevos.</li>
+      <li><strong>Internet:</strong> Para la comunicación en tiempo real.</li>
+    </ul>
+    <h3>Opcionales</h3>
+    <ul>
+      <li><strong>Micrófono:</strong> Para grabar notas de voz (si se activa la función).</li>
+      <li><strong>Ubicación:</strong> Para mostrar distancia aproximada entre usuarios.</li>
+    </ul>
+    <p style="margin-top:10px; font-size:13.5px; color:var(--muted);">Puedes revocar cualquier permiso desde Ajustes → Aplicaciones en tu dispositivo Android.</p>
+  </section>
+
+  <!-- 9. MENORES -->
+  <section>
+    <h2><span class="ico">🔞</span>9. Menores de Edad</h2>
+    <ul>
+      <li>Aura está diseñada exclusivamente para <strong>personas mayores de 18 años</strong>.</li>
+      <li>No recopilamos datos de menores de manera intencional.</li>
+      <li>Si detectamos que un usuario es menor de edad, su cuenta será eliminada de inmediato.</li>
+      <li>Si eres padre/madre y crees que tu hijo/a tiene cuenta en Aura, contáctanos para eliminación inmediata.</li>
+    </ul>
+  </section>
+
+  <!-- 10. COOKIES Y SESIONES -->
+  <section>
+    <h2><span class="ico">🍪</span>10. Sesiones y Tecnologías Similares</h2>
+    <ul>
+      <li>Usamos <strong>tokens de sesión JWT</strong> para mantener tu sesión activa de forma segura.</li>
+      <li><strong>No usamos cookies de terceros</strong> con fines publicitarios.</li>
+      <li>Recopilamos datos de uso anónimos y agregados para mejorar la app.</li>
+    </ul>
+  </section>
+
+  <!-- 11. TRANSFERENCIAS INTERNACIONALES -->
+  <section>
+    <h2><span class="ico">🌍</span>11. Transferencias Internacionales</h2>
+    <p>Tus datos pueden ser procesados en servidores ubicados fuera de Colombia (por ejemplo, en Estados Unidos, a través de Supabase y Firebase). Estas transferencias se realizan bajo garantías adecuadas de seguridad y cumplimiento legal, conforme al <strong>Decreto 1377 de 2013</strong> (Colombia) y el <strong>GDPR</strong> (cuando aplica para usuarios europeos).</p>
+  </section>
+
+  <!-- 12. CAMBIOS -->
+  <section>
+    <h2><span class="ico">📢</span>12. Cambios a esta Política</h2>
+    <ul>
+      <li>Notificaremos cambios importantes a través de la app o por correo electrónico.</li>
+      <li>La fecha de "última actualización" siempre estará visible al inicio de este documento.</li>
+      <li>El uso continuado de la app tras los cambios implica la aceptación de la política actualizada.</li>
+      <li>Para cambios sustanciales, solicitaremos tu consentimiento explícito.</li>
+    </ul>
+  </section>
+
+  <!-- 13. CUMPLIMIENTO -->
+  <section>
+    <h2><span class="ico">✅</span>13. Cumplimiento Legal</h2>
+    <p>Esta política cumple con:</p>
+    <div class="compliance">
+      <div class="comp-badge">🇨🇴 Ley 1581 de 2012 — Colombia</div>
+      <div class="comp-badge">🇨🇴 Decreto 1377 de 2013 — Colombia</div>
+      <div class="comp-badge">🇪🇺 GDPR — Reglamento Europeo</div>
+      <div class="comp-badge">📱 Políticas de Google Play Store</div>
+      <div class="comp-badge">🔒 Estándar HTTPS / TLS</div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <div class="contact-box">
+    <h3>¿Tienes preguntas sobre tu privacidad?</h3>
+    <p style="color:var(--muted); font-size:14px; margin: 8px 0 16px;">Contáctanos y responderemos en máximo 30 días hábiles.</p>
+    <p>📧 <a href="mailto:jssierrapi@unadvirtual.edu.co">jssierrapi@unadvirtual.edu.co</a></p>
+    <p style="margin-top:6px; font-size:13px; color:var(--muted);">Desarrollador: Sebastian Sierra · Colombia</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Aura: ligar & chat · Sebastian Sierra · Todos los derechos reservados</p>
+  <p style="margin-top:4px;">Esta política de privacidad fue diseñada para cumplir con los requisitos de Google Play Store.</p>
+</footer>
+
+</body>
+</html>
